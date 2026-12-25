@@ -11,8 +11,9 @@ Compared with 2.7 Alpha:
 - **Focused hover zoom.** Only the name under your mouse grows and brightens. Its neighbors stay the same size and in place.
 - **Click feedback.** A clicked name briefly grows a little more.
 - **Cleaner look.** The oval background glow, the cursor-proximity zoom and the elastic movement have been removed.
-- **Text colors.** Choose the default colors or set your own inactive and active RGB colors in the manager.
-- **Redesigned manager.** It has a new banner and a larger, roomier layout.
+- **Welcome guide.** A short first-run guide shows you how to use AMBIENT and its manager.
+- **New default shortcuts.** This PC, Settings, Recycle Bin, Task Manager, Power Off and Mute.
+- **Better manager.** New banner, clearer buttons, text colors, a draggable option and Restore defaults.
 
 ## Features
 
@@ -22,14 +23,14 @@ Compared with 2.7 Alpha:
 - Smooth hover animation
 - Layout generated automatically from your shortcut list
 - Shows the title “AMBIENT” when there are no shortcuts
-- Draggable, snaps to screen edges and stays on screen
+- Draggable by default (change it in the manager or in Rainmeter), snaps to screen edges and stays on screen
 
 ## Installation
 
 1. Install [Rainmeter](https://www.rainmeter.net/) 5.0.2 or newer.
 2. Download `AMBIENT_V3.rmskin` from the Releases page.
 3. Double-click the file and install it through Rainmeter Skin Installer.
-4. In Rainmeter’s Manage window, load `AMBIENT\AMBIENT.ini`.
+4. Follow the welcome guide. You can also load `AMBIENT\AMBIENT.ini` from Rainmeter’s Manage window.
 
 ## Managing shortcuts
 
@@ -37,7 +38,9 @@ Load `AMBIENT\Manager\AMBIENT-Manager.ini` to open the AMBIENT Manager. It uses 
 
 1. Add, edit, delete or reorder your shortcuts.
 2. Optionally set your text colors.
-3. Click **Save & refresh** to update the desktop launcher.
+3. Click **Save changes** to update the desktop launcher.
+
+If something goes wrong, click **Restore defaults** to bring back the original shortcuts. This replaces your own shortcuts.
 
 | Type | Target example |
 | --- | --- |
@@ -52,7 +55,7 @@ Command shortcuts run with your user permissions, so only add commands you under
 
 ## Editing shortcuts and appearance
 
-**Use the AMBIENT Manager (`AMBIENT\Manager\AMBIENT-Manager.ini`) to edit your shortcuts and text colors. Avoid editing the `.inc` files by hand.** `Shortcuts.inc` is generated automatically, so manual changes to it are overwritten.
+**Use the AMBIENT Manager to edit your shortcuts and text colors. Avoid editing the `.inc` files by hand.** `Shortcuts.inc` is generated automatically, so manual changes to it are overwritten.
 
 ## Coming in later versions
 
@@ -60,6 +63,7 @@ Command shortcuts run with your user permissions, so only add commands you under
 - Font size
 - Spacing
 - Animation settings
+- Scrolling for long shortcut lists
 
 ## License
 
