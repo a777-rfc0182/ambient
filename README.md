@@ -5,9 +5,10 @@ AMBIENT is a minimalist, customizable text launcher for Rainmeter on Windows. It
 **Updated to Version 3.**
 
 # DOWNLOAD AMBIENT
-<a href="YOUR_EXACT_GITHUB_RELEASES_URL">
-  <img src="YOUR_EXACT_SHIELDS_IO_URL_WITH_8B0000" height="45" alt="Download AMBIENT v3">
+<a href="https://github.com">
+  <img src="https://img.shields.io/badge/Download-AMBIENT_v3-8B0000?style=for-the-badge" height="45" alt="Download AMBIENT v3">
 </a>
+
 
 
 
