@@ -67,4 +67,4 @@ Command shortcuts run with your user permissions, so only add commands you under
 
 ## License
 
-AMBIENT is created by Suhaan Ahmed and released under the [MIT License](LICENSE). You can modify and share it, but copies must keep the copyright and license notice.
+AMBIENT is created by RFC0182/Suhaan Ahmed and released under the [MIT License](LICENSE). You can modify and share it, but copies must keep the copyright and license notice.
