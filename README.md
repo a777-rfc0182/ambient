@@ -1,11 +1,11 @@
 # AMBIENT
 
 AMBIENT is a minimalist, customizable text launcher for Rainmeter on Windows. It shows your shortcuts as a quiet vertical list of names on the desktop, and you manage them through a built-in graphical manager.
+**Updated to Version 3.**
 
 # DOWNLOAD AMBIENT
 [![Download AMBIENT v3](https://shields.io)](https://github.com/a777-rfc0182/ambient/releases/tag/v3.0)
 
-**Updated to Version 3.**
 
 ## What’s new in v3
 
